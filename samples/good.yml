@@ -1,0 +1,13 @@
+# SYNTHETIC SAMPLE playbook - invented hosts/tasks for this repo only.
+- name: Configure edge router baseline (synthetic)
+  hosts: edge_routers
+  become: true
+  tasks:
+    - name: Set hostname fact file
+      ansible.builtin.copy:
+        content: "hostname EDGE-RTR1\n"
+        dest: /tmp/edge-rtr1.cfg
+        mode: "0644"
+    - name: Show the target hostname
+      ansible.builtin.debug:
+        var: inventory_hostname

@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE playbook - deliberately messy so the linter has something to flag.
+- tasks:
+    - shell: echo hello
+    - name: Chatty task
+      debug: {}
